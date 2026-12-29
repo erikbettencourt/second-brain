@@ -38,7 +38,8 @@ The one-page shared rulebook. Setup or an update fills in {{NAME}}, {{MY_RULES}}
 1. **Every active project has a next step** small enough to finish in one sitting.
 2. **A project is quiet after the number of days in My rules,** unless it has its own number. Then it's brought up once, with one small step.
 3. **Related projects are linked** when a project is created, on both of them. Whoever works on one reads the ones it links to first, and stops there.
-4. **No guilt.** "Not now", pausing and dropping are all fine answers.
+4. **References are opened first.** They're the links on a project to things kept elsewhere, such as a style guide, requirements or a live site. Whoever works on it opens every one before starting.
+5. **No guilt.** "Not now", pausing and dropping are all fine answers.
 
 ## Open these when you need them
 

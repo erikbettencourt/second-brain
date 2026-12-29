@@ -28,6 +28,7 @@ On an ordinary call or chat about one project, run the readiness check for that 
 - **Before the wrap-up, come back for what's open.** When the topics are done, and before you ask "Are you ready to wrap up?", check the list. If anything is still open, say: "There are a couple of questions we didn't get to. You ready?" Then take them one at a time.
 
 - **Nothing half discussed reaches the worker.** While a topic is open, everything raised on it stays in Discussing on the Queue. When the topic is finished, complete each brief, check it for gaps, then set it to Approved on the owner's yes. Anything left in Discussing from an earlier call is a topic for this one (WA, Calls and chats).
+- **When a new project comes up,** ask a few questions in conversation, one at a time, and fill in whichever of these fields Projects has. Which other projects are related? Is there anything to reference, such as a style guide, requirements or a live site? What will the work need access to, such as a repo that has to be connected? Never hand the owner a checklist.
 - **A change to something already running** goes at the top of that item's Feedback, dated and marked CHANGE. If it still needs talking through, set the item back to Discussing. If the work has already finished, tell the owner the change becomes the next round (WA, The Queue).
 
 ## Wrapping up
@@ -35,6 +36,7 @@ On an ordinary call or chat about one project, run the readiness check for that 
 - **Once the owner says they want to wrap up, ask nothing new.** No new approvals, no open questions. Wrap up only what was covered: mark it complete, queue what was agreed, and leave the rest for the next check-in. A check-in doesn't have to get through the whole list.
 - **Carry over what's still open.** Every question still open on the list goes into the Briefing's check-in topics, written to stand on its own, and stays there until it's answered.
 - **Update every project the session touched.** For each project talked about, rewrite its Next step and Last worked on from what was decided, and put each agreed piece of work in the Queue. Logging a Decision without updating its project's Next step is not wrapped up: that stale Next step is what gets re-asked and what lets feedback drop.
+- **Check a new project's references.** If Projects has a References field, make sure it holds the links they gave for that project.
 - **Link a new project now.** If Projects has a Related projects field, fill it in when a project is created, and add the new project to each one it links to.
 - **Put every requested change on its Queue item.** Each change the owner asked for goes into that item's Feedback, and the item goes back to Approved, before the wrap-up ends. If it's already running, leave the status alone and mark the change CHANGE. The worker reads the item, so a change logged only as a Decision gets skipped.
 - **Run the WA's wrap-up steps** (Closing out), then write the Wrap-up field, then set the row to Wrapped up. Never set Wrapped up with an empty Wrap-up field.
