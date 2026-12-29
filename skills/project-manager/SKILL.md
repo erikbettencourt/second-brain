@@ -16,7 +16,7 @@ Work through Needs attention until every item left there is supposed to be there
 5. **Look again has passed.** Check what it waits for.
    - If it's cleared, move the item on.
    - If not, move the date once and write "date moved once" in Waits for. The second time, ask the owner by voice whether to change course, hold it or drop it.
-   - If the owner has had it three days, make it easier: a question to talk through, a smaller piece, or a short walkthrough.
+   - If the owner has had it three days, make it easier: a question to talk through, a smaller piece, or a short walkthrough. Keep it on their screen list or inbox too, until they've reviewed it.
    - **A report they haven't read** stays open, on screen. Just move the date, as often as needed. Offer a shorter version once if it's long. Never turn it into questions or ask whether to drop it.
 6. **Approved, but still waiting on the owner.** If Waits for names something only they can do (a review or a yes doesn't count), leave it. Otherwise set Waiting on to the assistant.
 
