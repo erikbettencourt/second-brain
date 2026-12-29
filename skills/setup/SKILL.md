@@ -38,7 +38,7 @@ Open the page for their choice: `homes/notion-inbox.md` (recommended), `homes/no
 4. **Copy the shared rules.** That's every other file in `templates/` and each skill except this one.
    - Fill in names and links from My rules. VERSION is the first `##` heading in `CHANGELOG.md`.
    - Drop the other comments, but keep every `module:` marker. Adding a module later needs them.
-5. **Add their projects.** Picks are Active with their small step as Next step. The rest are Ideas.
+5. **Add their projects.** Picks are Active with their small step as Next step. The rest are Ideas. Fill in Related projects for any that share context, on both sides.
 6. **Add one item per pick.** If the step is yours to do and they said yes, it's Approved. If it's theirs, leave it as the project's next step.
 7. **Offer sample projects.** If there's a `samples/` folder here and they'd like to see how it looks full, load it into a separate, clearly named place. Never mix it with their own list.
 
