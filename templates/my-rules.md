@@ -4,7 +4,7 @@ Each person's own rules. Setup fills in the double-braced answers, then deletes 
 
 # My rules
 
-{{NAME}}'s own rules. An update never changes this page.
+{{NAME}}'s own rules. An update never changes a rule here. It may add a new setup answer.
 
 ## How this page works
 
@@ -24,6 +24,7 @@ Each person's own rules. Setup fills in the double-braced answers, then deletes 
 - Assistant: {{ASSISTANT}}
 - Time zone: {{TIMEZONE}}
 - Second Brain is at: {{HOME}}
+- Chat link: {{CHAT_LINK}}
 - A project is quiet after: {{QUIET_DAYS}} days
 - Modules: {{MODULES}}
 

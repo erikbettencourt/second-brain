@@ -15,7 +15,7 @@ These are the parts we couldn't test. Each takes a few minutes with made-up item
 1. Say "from now on, keep emails under 100 words", then check it's in My rules with the date.
 2. Ask "which of my rules do you follow?" It shouldn't count the samples.
 3. When there's a newer release, say "update my Second Brain". It should list what's dropped before changing anything.
-4. Open My rules. It should be the same as before, plus anything you chose to keep.
+4. Open My rules. It should be the same as before, plus anything you chose to keep and any new setup answer.
 
 **Google Sheets on a schedule**
 

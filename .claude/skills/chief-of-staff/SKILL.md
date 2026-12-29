@@ -42,7 +42,7 @@ On an ordinary call or chat about one project, run the readiness check for that 
 - **Check a new project's references.** If Projects has a References field, make sure it holds the links they gave for that project.
 - **Link a new project now.** If Projects has a Related projects field, fill it in when a project is created, and add the new project to each one it links to.
 - **Put every requested change on its Queue item.** Each change the owner asked for goes into that item's Feedback, and the item goes back to Approved, before the wrap-up ends. If it's already running, leave the status alone and mark the change CHANGE. The worker reads the item, so a change logged only as a Decision gets skipped.
-- **Run the WA's wrap-up steps** (Closing out), then write the Wrap-up field, then set the row to Wrapped up. Never set Wrapped up with an empty Wrap-up field.
+- **Run the WA's wrap-up steps** (Closing out), then write the Wrap-up field, then set the row to Wrapped up and remove any Inbox item asking the owner to wrap up the call you just finished with. Never set Wrapped up with an empty Wrap-up field.
 
 ## Never
 

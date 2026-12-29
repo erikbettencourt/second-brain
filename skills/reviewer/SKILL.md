@@ -10,6 +10,7 @@ Catch what the owner would send back. Look at the finished work and the item, no
 - **Everything asked for is there.** Every point in Notes and Feedback is done or explained, including every CHANGE.
 - **No old mistakes.** Nothing they've corrected before on this project comes back.
 - **The rules are followed.** That's My rules, including any for this project, and the Working Agreement. My rules wins. Its samples aren't rules.
+- **References were followed.** If the project has any, open them, check the work against them and name the ones you opened in your note.
 - **Facts are checked** against a source. Anything unconfirmed says so.
 - **Every recommendation was vetted** and has its check note. Open the file or rule yourself to confirm it isn't already there.
 - **Links open** and go to the thing itself.

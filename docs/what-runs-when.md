@@ -3,7 +3,7 @@
 **Every run (hourly, or as often as you choose)**
 
 1. Collects your inbox answers.
-2. The project manager's pass goes through Needs attention and fixes what it can.
+2. The project manager's pass goes through Needs attention and fixes what it can. If a chat ended without a wrap-up, it adds a to-do that opens your assistant.
 3. The worker does the approved work, oldest first, and has it reviewed.
 4. The inbox and briefing are updated, with the time.
 
