@@ -5,7 +5,7 @@ The list is the heart of it. Everything else is a light store beside it. Fields 
 | Store | Fields | Notes |
 | --- | --- | --- |
 | List | See [templates/list.md](../templates/list.md) | One item per piece of work |
-| Projects | Name, Status, Why it matters, Next step, Last worked on, Quiet after, Resume when | Status is Idea, Active, Paused or Done. Quiet after is empty unless this project has its own number. |
+| Projects | Name, Status, Why it matters, Next step, Last worked on, Related projects, References, Quiet after, Resume when | Status is Idea, Active, Paused or Done. Related projects links both ways, and is empty when nothing is related. References holds links to things kept outside the Second Brain, such as a style guide, requirements or a live site, as many as the project needs, or none. Quiet after is empty unless this project has its own number. |
 | Decisions | Decision, Date, Project, Item | Item is the ID it changed, or "none" |
 | Notes | Name, Date, Status, Project, then the notes | One entry per conversation. Status is Open or Wrapped up. |
 | Finished work | Name, Type, Project, Item, Link | The work itself. Review status lives on the list only. |
@@ -74,7 +74,7 @@ One database each for the List, Projects, Decisions, Notes and Finished work, at
 | Look again, Added, Approved on, Last worked on, Date | Date |
 | Changed | Checkbox. Ticked means Yes. |
 | Open, Link | URL |
-| Project, Item | Relation |
+| Project, Item, Related projects | Relation |
 | ID, and everything else | Text |
 
 Make a saved view for each one in the list rules: Waiting on you on screen, Waiting on you by voice, Held, With the assistant, and Needs attention.

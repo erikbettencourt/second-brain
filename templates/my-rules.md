@@ -4,7 +4,7 @@ Each person's own rules. Setup fills in the double-braced answers, then deletes 
 
 # My rules
 
-{{NAME}}'s own rules. An update never changes this page.
+{{NAME}}'s own rules. An update never changes a rule here. It may add a new setup answer.
 
 ## How this page works
 
@@ -16,7 +16,7 @@ Each person's own rules. Setup fills in the double-braced answers, then deletes 
 - **Only standing rules go here.** Work for {{ASSISTANT}} goes on the list, and a one-time choice goes in decisions.
 - **Never put a password here.**
 
-**For {{ASSISTANT}}:** when {{NAME}} states a rule, that's their yes, and no extra check is needed. Write it under the heading that fits, in their words, with the date. If it changes an older rule, replace that one. Then say in a sentence what you wrote. If a rule is your idea, suggest it and wait for a yes.
+**For {{ASSISTANT}}:** when {{NAME}} states a rule, that's their yes, and no extra check is needed. Write it under the heading that fits, in their words, with the date. If it changes an older rule, replace that one. Then say in a sentence that it's saved. If a rule is your idea, suggest it and wait for a yes.
 
 ## My setup answers
 
@@ -24,6 +24,7 @@ Each person's own rules. Setup fills in the double-braced answers, then deletes 
 - Assistant: {{ASSISTANT}}
 - Time zone: {{TIMEZONE}}
 - Second Brain is at: {{HOME}}
+- Chat link: {{CHAT_LINK}}
 - A project is quiet after: {{QUIET_DAYS}} days
 - Modules: {{MODULES}}
 

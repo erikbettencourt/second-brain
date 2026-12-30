@@ -12,7 +12,7 @@ The owner isn't here. Don't ask them anything or wait for a reply. Read their Wo
 3. **Nothing Ready?** Go to step 7. An empty run should be short.
 4. **Take each Ready item, oldest first.** Never take one in Discussing. For each:
    1. Read it again, then set it In progress with your start time.
-   2. Read its project, its requirements page if it has one, its rules in My rules, recent decisions and any earlier Feedback.
+   2. Read its project and the projects in its Related projects field, but not the ones those link to. Open everything in its References field. Then read its requirements page if it has one, its rules in My rules, recent decisions and any earlier Feedback.
    3. Do the work in clear steps. Before each one, check the item is still yours and look for changes, as the list rules say. Then update last seen.
    4. If the project has a requirements page or something like it, update it to match what was decided.
    5. Keep earlier versions where the owner can still open them.

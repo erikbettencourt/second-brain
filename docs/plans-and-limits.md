@@ -13,6 +13,8 @@ You need a paid Claude or ChatGPT account. A free Notion workspace and a free Go
 | ChatGPT Go | Not confirmed for hourly runs | Same |
 | Free plans | No | |
 
+**What it costs.** ChatGPT Plus is listed at $20 a month ([OpenAI's pricing page](https://chatgpt.com/pricing)). Claude Pro is $20 billed monthly, or $17 a month billed yearly ([Claude's pricing page](https://claude.com/pricing)). Both were checked on December 30, 2026.
+
 **Runs use your plan's allowance.** Claude counts them like any other chat. We haven't measured what a month of hourly runs uses on the smallest plan, so start hourly and slow down if you hit your limit.
 
 ## Notion's free plan

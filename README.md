@@ -26,11 +26,19 @@ You can start with the first and move into Notion later. The files are shaped fo
 
 **This version is new.** Nobody has tested the whole setup from start to finish yet, so expect a rough edge or two. [What's been tested](#whats-been-tested) has the details. If you'd rather use the older version, which runs on Claude Code and Notion, [download 1.0](https://github.com/erikbettencourt/second-brain/archive/a535065f359ea7cd5fc44c9c02a4084094633108.zip) and follow its README.
 
+**Before you start,** you need these accounts:
+
+| Account | Do you need it? | Cost | Sign up |
+| --- | --- | --- | --- |
+| Claude or ChatGPT, on a paid plan | Yes, one of them. Claude Pro or ChatGPT Plus is enough to start | $20 a month each, checked December 30, 2026 | [Claude](https://claude.ai) or [ChatGPT](https://chatgpt.com) |
+| Notion | Only if you want your inbox or everything in Notion | Free for the recommended setup | [Notion](https://www.notion.com/signup) |
+| Google | Only if you pick Google Sheets | Free | [Google](https://accounts.google.com/signup) |
+
 1. Open the [latest release](https://github.com/erikbettencourt/second-brain/releases/latest), download **Source code (zip)** at the bottom and unzip it. You don't need a GitHub account.
 2. Make a folder called Second Brain and put the unzipped folder inside it.
 3. Open the Claude or ChatGPT desktop app and give it the Second Brain folder.
 4. Say "Read skills/setup/SKILL.md in the setup files and set up my Second Brain."
-5. Answer the questions, connect what it asks for, and paste the two blocks it gives you.
+5. It guides you one step at a time. You pick your projects, it builds your list and your inbox, and the scheduled task comes last. Your part is to answer the questions, connect what it asks for and paste two blocks.
 
 **No desktop app?** If you're using Google Sheets or Notion, start a chat, attach the zip and say the same thing.
 
@@ -45,7 +53,7 @@ Setup ends with a test that goes from your phone to your list and back. It isn't
 
 ## Update it
 
-An update replaces only the shared rules. It never changes My rules, your list or your work.
+An update replaces only the shared rules. It never changes your rules, your list or your work, though it may add a new setup answer to My rules.
 
 1. Open the [latest release](https://github.com/erikbettencourt/second-brain/releases/latest), download **Source code (zip)** and unzip it into your Second Brain folder, in place of the old setup files. With Sheets or Notion, you can attach the zip to a chat.
 2. Say "Read skills/setup/SKILL.md in the new setup files and update my Second Brain."
@@ -60,7 +68,8 @@ We're being careful not to promise more than we've tried.
 - **Tested with a fresh Claude session:** it read a filled-in example, followed the person's rules over the shared ones, ignored the samples and knew where a new rule goes. It didn't run setup or an update.
 - **Tested by hand in a chat, with Claude:** adding, changing and clearing a row in Google Sheets.
 - **Changed after testing:** a review found gaps in the inbox and change rules. Those rules were rewritten and tested again the same way. The weekly pass and setup questions haven't been run.
-- **Added after testing:** the wording for short to-dos and grouping, two reviewer checks, the safety rule lines, and the changes to the two 1.0 skills. They were read through, not run.
+- **Added after testing:** the wording for short to-dos and grouping, two reviewer checks, the safety rule lines, the changes to the two 1.0 skills, the rule about vetting recommendations, the to-do for a chat that never wrapped up, the Related projects and References fields, the reviewer's fact check, the rule about finished reports, reviews that stay on the list after three days, and the Before you start step and step by step order in setup. They were read through, not run.
+- **Tested on made-up files, with a fresh Claude session:** checking questions against past decisions. Two that were already settled came off, including one settled months earlier in a decision with no project on it. One was cut down to the part still open, one was kept with both earlier answers quoted, and two real ones stayed, including one marked Not checked yet. That was the project manager's pass. The check before a check-in was run once, by another session. It found a gap with same-day decisions, and that's fixed.
 - **Not tested yet:** setup from start to finish, the inbox on a real free Notion workspace, My rules and updates in Notion or Google Sheets, scheduled runs on this version, a Google Sheets inbox, anything on ChatGPT, and any to-do app.
 
 [Test it yourself](docs/try-it.md) has short steps for each. [Plans and limits](docs/plans-and-limits.md) shows what we checked and where it came from.
