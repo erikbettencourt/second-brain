@@ -7,7 +7,7 @@ description: Sets up a Second Brain, updates one, adds a module, or moves one in
 
 You ask a few questions, build everything, and prove it works. Ask one question at a time, in plain words. Never save the person's answers in these setup files.
 
-**Guide them like an onboarding wizard.** Give one step at a time, say in a few words what it's for, and wait until it's done before the next. The order is always accounts, projects, the project list, the inbox, then the scheduled task last, so its first run has something to work on.
+**Guide them like an onboarding wizard.** Give one step at a time, say in a few words what it's for, and wait until it's done before the next. The order is always accounts, projects, the project list, the inbox, then the scheduled task last, so everything is in place before its first run.
 
 If they already have a Second Brain, don't build another. One made with 1.0 has a changelog line in its Working Agreement that names second-brain or chief-of-staff-agent, this project's old name. Go to Updating or Adding a module, or to `homes/notion.md` for moving or upgrading from 1.0.
 
@@ -40,8 +40,8 @@ Read it back in a few lines and get one yes.
 
 Open the page for their choice: `homes/notion-inbox.md` (recommended), `homes/notion.md` or `homes/local.md`.
 
-1. **Connect first,** for chats and for the scheduled task. Try one small write to each place. If a write fails, stop and fix it, or offer another home.
-2. **Create the stores** from `core/stores.md`.
+1. **Accounts, then connect.** If their home needs Notion or Google and they don't have an account yet, help them make it now, with the links in Before you start. Then connect everything, for chats and for the scheduled task. Try one small write to each place. If a write fails, stop and fix it, or offer another home.
+2. **Create the stores** from `core/stores.md`, except the inbox.
 3. **Fill in My rules** from `templates/my-rules.md`. Every answer about how they like things goes here, not in a shared page. Keep the samples as they are.
    - ASSISTANT is Claude or ChatGPT. QUIET_DAYS is 7 unless they said otherwise.
    - CHAT_LINK is the page where they talk to you, so a to-do can open it. Use https://claude.ai/new or https://chatgpt.com for now.
@@ -51,13 +51,14 @@ Open the page for their choice: `homes/notion-inbox.md` (recommended), `homes/no
    - Drop the other comments, but keep every `module:` marker. Adding a module later needs them.
 5. **Add their projects.** Picks are Active with their small step as Next step. The rest are Ideas. Fill in Related projects for any that share context, on both sides. If they mentioned a style guide, requirements or a site for one, put the link in its References.
 6. **Add one item per pick.** If the step is yours to do and they said yes, it's Approved. If it's theirs, leave it as the project's next step.
-7. **Offer sample projects.** If there's a `samples/` folder here and they'd like to see how it looks full, load it into a separate, clearly named place. Never mix it with their own list.
+7. **Build the inbox** as their home's page says, and fill it with anything waiting on them. In Everything in Notion, it's the Waiting on you views.
+8. **Offer sample projects.** If there's a `samples/` folder here and they'd like to see how it looks full, load it into a separate, clearly named place. Never mix it with their own list.
 
 ## 4. Hand over
 
-Their part is two pastes. Give them one at a time, and wait until each is done. Both are ready to copy from the filled-in prompts page: the custom instructions first, then the scheduled task with its connectors. The scheduled task is always last, once their projects are on the list and the inbox is there. If the instructions went into a project, ask them to copy that project's address, and save it as the Chat link in My rules.
-
 If they don't use the Notion inbox, recommend connecting a to-do app (`homes/local.md`) and say it's worth doing. It still works without one.
+
+Their part is two pastes. Give them one at a time, and wait until each is done. Both are ready to copy from the filled-in prompts page: the custom instructions first, then the scheduled task with its connectors. The scheduled task is always last, once their projects are added and the inbox is there. If the instructions went into a project, ask them to copy that project's address, and save it as the Chat link in My rules.
 
 ## 5. Prove it
 
