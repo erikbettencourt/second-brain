@@ -2,8 +2,29 @@
 
 Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and three numbers. Second Brain v2.0 is tagged `v2.0.0`.
 
-## Unreleased
+## v2.2.0, Second Brain v2.2
 
+Setup now starts with what you need and guides you one step at a time, and your chief of staff stops asking things you've already settled.
+
+**Not tested from start to finish yet.** Nobody has done a full setup on a real, empty workspace. Most of what's new was read through and not run. The README says what was tested.
+
+**Setup**
+
+- **Before you start.** Setup and the README begin with the accounts you need, with a sign-up link for each. Notion is only needed if you choose a home that uses it, and Google only if you pick Google Sheets.
+- **One step at a time, in a set order.** It goes accounts, projects, the project list, the inbox, then the scheduled task last, so its first run has something to work on.
+- **New setup answer, Chat link.** It goes in My rules, so a to-do can open your assistant. If you're updating, use the address of the project you talk in, or your assistant's new chat page.
+
+**Projects**
+
+- **Projects can link to each other.** A Related projects field connects projects that share context, and work starts by reading the ones it links to.
+- **Projects can hold references.** A References field keeps links to things outside your Second Brain, and work starts by opening them. A new project starts with a few questions, asked one at a time.
+- **Both fields are optional.** If you're updating, they're added empty.
+
+**The shared rules**
+
+- **Forgot to wrap up? You get a to-do.** When a chat ends without a wrap-up, one item asks you to finish it, and its link opens your assistant.
+- **Your list keeps what you haven't reviewed.** When a review waits three days, it's raised at a check-in and stays on your list until you've done it.
+- **Facts are checked sentence by sentence.** The reviewer writes the line that backs each one beside it, uses only trusted sources, and checks again after any rewording.
 - **Settled questions don't come back.** Every question for you is checked against the project's past decisions before it's asked, and again before a check-in. The question carries a note saying what it was checked against. If nobody has checked one yet, it waits on the list instead of being asked or dropped.
 - **Shorter confirmations.** When something's done, you hear one sentence, wrap-ups included. It doesn't list the changes or repeat what you just talked about.
 - **Reports wait for you to read them.** When a report is ready, you hear so in one line and it goes on your to-do list with a link. Nobody goes through it with you or asks about its recommendations until you've read it and bring it up.

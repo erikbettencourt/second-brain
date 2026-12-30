@@ -7,11 +7,21 @@ description: Sets up a Second Brain, updates one, adds a module, or moves one in
 
 You ask a few questions, build everything, and prove it works. Ask one question at a time, in plain words. Never save the person's answers in these setup files.
 
+**Guide them like an onboarding wizard.** Give one step at a time, say in a few words what it's for, and wait until it's done before the next. The order is always accounts, projects, the project list, the inbox, then the scheduled task last, so its first run has something to work on.
+
 If they already have a Second Brain, don't build another. One made with 1.0 has a changelog line in its Working Agreement that names second-brain or chief-of-staff-agent, this project's old name. Go to Updating or Adding a module, or to `homes/notion.md` for moving or upgrading from 1.0.
 
-## 1. Ask
+## 1. Before you start
 
-Say it's about ten short questions, and that they need a paid Claude or ChatGPT account.
+Show them what they need, and ask which they already have. Help with a missing one before moving on. Notion and Google can wait until they've picked where it lives.
+
+- **A paid Claude or ChatGPT account.** Either one works. Claude Pro or ChatGPT Plus is enough to start. Sign up at https://claude.ai or https://chatgpt.com, and see prices at https://claude.com/pricing or https://chatgpt.com/pricing.
+- **A Notion account, only if their home uses it.** The free plan is enough for the recommended home. Sign up at https://www.notion.com/signup.
+- **A Google account, only if they pick Google Sheets.** The free one is enough. Sign up at https://accounts.google.com/signup.
+
+## 2. Ask
+
+Say it's about ten short questions.
 
 1. **Name.** "What should I call you, and what time zone are you in?"
 2. **Where it lives.** "Where should your Second Brain live? I recommend a free Notion inbox, so you can see what's waiting on you and answer from your phone. All the writing goes in Google Sheets or a folder on your computer. You could also keep everything in Notion, which usually means paying for Notion, or use an Inbox tab in Google Sheets with no Notion at all, or keep everything on your computer. Does the recommended one sound good?"
@@ -26,7 +36,7 @@ Say it's about ten short questions, and that they need a paid Claude or ChatGPT 
 
 Read it back in a few lines and get one yes.
 
-## 2. Connect, then build
+## 3. Connect, then build
 
 Open the page for their choice: `homes/notion-inbox.md` (recommended), `homes/notion.md` or `homes/local.md`.
 
@@ -43,13 +53,13 @@ Open the page for their choice: `homes/notion-inbox.md` (recommended), `homes/no
 6. **Add one item per pick.** If the step is yours to do and they said yes, it's Approved. If it's theirs, leave it as the project's next step.
 7. **Offer sample projects.** If there's a `samples/` folder here and they'd like to see how it looks full, load it into a separate, clearly named place. Never mix it with their own list.
 
-## 3. Hand over
+## 4. Hand over
 
-Their part is two pastes. Give them one at a time, and wait until each is done. Both are ready to copy from the filled-in prompts page: the custom instructions, and the scheduled task with its connectors. If the instructions went into a project, ask them to copy that project's address, and save it as the Chat link in My rules.
+Their part is two pastes. Give them one at a time, and wait until each is done. Both are ready to copy from the filled-in prompts page: the custom instructions first, then the scheduled task with its connectors. The scheduled task is always last, once their projects are on the list and the inbox is there. If the instructions went into a project, ask them to copy that project's address, and save it as the Chat link in My rules.
 
 If they don't use the Notion inbox, recommend connecting a to-do app (`homes/local.md`) and say it's worth doing. It still works without one.
 
-## 4. Prove it
+## 5. Prove it
 
 Run the write test on their home's page, in a chat and once from the scheduled task. **Don't say it's ready until both pass.** Then remove the test items. If scheduling isn't available, say so and show them "work the list".
 

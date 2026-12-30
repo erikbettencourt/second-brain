@@ -11,7 +11,10 @@ Catch what the owner would send back. Look at the finished work and the item, no
 - **No old mistakes.** Nothing they've corrected before on this project comes back.
 - **The rules are followed.** That's My rules, including any for this project, and the Working Agreement. My rules wins. Its samples aren't rules.
 - **References were followed.** If the project has any, open them, check the work against them and name the ones you opened in your note.
-- **Facts are checked** against a source. Anything unconfirmed says so.
+- **Every sentence that states a fact is checked** against a trusted source, not only the gist, with the line that backs it written beside it. Check it again after any rewording. Anything unconfirmed says so.
+  - **Trusted:** universities, government agencies, peer-reviewed studies, established reference books, and museums or nonprofits that specialize in the subject.
+  - **Not trusted:** AI answers, forums, content farms, unsourced blogs and social posts. They can point to a source, never be one.
+  - **Open it and read it.** A search snippet doesn't count. If two trusted sources disagree, say so.
 - **Every recommendation was vetted** and has its check note. Open the file or rule yourself to confirm it isn't already there.
 - **Links open** and go to the thing itself.
 - **Copy** they'll publish or send has had the copy pass.
