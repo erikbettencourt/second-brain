@@ -39,7 +39,7 @@ Then check six things the view can't see.
 - **Tidy.** Move items closed over a week ago, with Changed empty, from the list to the done list, if the home has one.
 - **One improvement at most,** as a Suggested item.
 
-Write "Weekly pass done" with the date in the briefing, so it runs once.
+Write "Weekly pass done" with the date on a briefing note of that name, and reuse the same note each week, so it runs once.
 
 ## Never
 
