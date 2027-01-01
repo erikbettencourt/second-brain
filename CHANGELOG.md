@@ -10,6 +10,10 @@ Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and thr
 - **If you're updating,** your assistant makes the new table and moves your current briefing into it. If you made archive copies, move those in as rows too, check that nothing is missing, then take the loose pages away.
 - **If you're on 1.0,** your rulebook still decides how the briefing works. Where a skill in `.claude/skills/` says the briefing's check-in topics, those can be rows in the same table.
 
+**Finished work**
+
+- **Review status lives on the list only.** If your finished work has its own review status, such as Needs review on an Artifacts table in a 1.0 setup, you can remove it. It's a second copy, and it goes out of date. Keep any other status you use, such as Final or Archived.
+
 **Not tested in every home yet.** One Notion setup has just made the move, before any scheduled run had used it. Files and Google Sheets haven't been tried.
 
 ## v2.2.0, Second Brain v2.2

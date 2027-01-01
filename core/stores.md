@@ -8,7 +8,7 @@ The list is the heart of it. Everything else is a light store beside it. Fields 
 | Projects | Name, Status, Why it matters, Next step, Last worked on, Related projects, References, Quiet after, Resume when | Status is Idea, Active, Paused or Done. Related projects links both ways, and is empty when nothing is related. References holds links to things kept outside the Second Brain, such as a style guide, requirements or a live site, as many as the project needs, or none. Quiet after is empty unless this project has its own number. |
 | Decisions | Decision, Date, Project, Item | Item is the ID it changed, or "none" |
 | Notes | Name, Date, Status, Project, then the notes | One entry per conversation. Status is Open or Wrapped up. |
-| Finished work | Name, Type, Project, Item, Link | The work itself. Review status lives on the list only. |
+| Finished work | Name, Type, Project, Item, Link | The work itself. Review status lives on the list only, so never add one here. |
 | Briefing | Name, Type, Status, Date, Details, Waits for, Look again | One row per run and one per note, from [templates/briefing.md](../templates/briefing.md). Type is Run or Note. Status is Open, Held or Settled. Only live rows are read, so it can grow for years. |
 | Inbox | See [templates/inbox.md](../templates/inbox.md) | A Notion table, an Inbox tab in Google Sheets, `inbox.md`, or a view when the list is in Notion |
 | My rules | From [templates/my-rules.md](../templates/my-rules.md) | The person's own rules and setup answers. Kept apart from Rules, so an update can't touch it. |
