@@ -2,6 +2,14 @@
 
 Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and three numbers. Second Brain v2.0 is tagged `v2.0.0`.
 
+## Unreleased
+
+**The shared rules**
+
+- **A forgotten wrap-up gets its to-do after one hour, not two.** When a chat ends without a wrap-up and its notes haven't changed for an hour, the to-do goes on your list.
+- **Your chief of staff uses the same hour.** When you start a new chat, it wraps up any other chat that's been quiet for an hour.
+- **If you're on 1.0,** the project manager skill in `.claude/skills/` says one hour too. If your own rulebook names a time, change it there as well.
+
 ## v2.3.0, Second Brain v2.3
 
 The briefing is now a small table that can't pile up, and review status lives in one place.
