@@ -2,7 +2,11 @@
 
 Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and three numbers. Second Brain v2.0 is tagged `v2.0.0`.
 
-## Unreleased
+## v2.3.0, Second Brain v2.3
+
+The briefing is now a small table that can't pile up, and review status lives in one place.
+
+**Not tested from start to finish yet.** Nobody has done a full setup on a real, empty workspace. One 1.0 setup in Notion has moved to the new briefing, and one full worker run with its project manager pass has used it since. Files and Google Sheets haven't been tried. The README says what was tested.
 
 **The briefing**
 
@@ -14,7 +18,9 @@ Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and thr
 
 - **Review status lives on the list only.** If your finished work has its own review status, such as Needs review on an Artifacts table in a 1.0 setup, you can remove it. First check that everything marked Needs review there is also on your list. It's a second copy, and it goes out of date. Keep any other status you use, such as Final or Archived.
 
-**Not tested in every home yet.** One 1.0 setup in Notion has made the move, and one full worker run with its project manager pass has used it since. Files and Google Sheets haven't been tried.
+**Samples**
+
+- **The main button goes last in its row,** in the household budget and on the samples page.
 
 ## v2.2.0, Second Brain v2.2
 
