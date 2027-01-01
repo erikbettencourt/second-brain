@@ -26,7 +26,7 @@ Then check seven things the view can't see.
 - **Every question checked?** Look at each open question for the owner, on the list, in the briefing and on finished work, except in a report they haven't read and brought up. Check any marked Not checked yet or with no check note, and any with something newer than its note (Checking a question, in the list rules).
 - **Every recommendation vetted?** Check any with no check note, and hold it until that's done (Checking a recommendation, in the list rules).
 - **Never made the list?** Read the notes since the last run. If the owner asked for something that isn't on the list, add it as Discussing.
-- **A chat that never wrapped up.** Its notes are still Open, and nothing in them has changed for two hours. If you can't see when they last changed, wait until the next day.
+- **A chat that never wrapped up.** Its notes are still Open, and nothing in them has changed for one hour. If you can't see when they last changed, wait until the next day.
   - **Add one item,** such as "Wrap up the garden plan chat". It's Discussing, waiting on the owner by voice, with the Chat link from My rules in Open. No Chat link? Leave Open empty.
   - **Once per chat,** even if the owner drops it, so check the done list too.
   - **Set it to Done** once the notes say Wrapped up. Never wrap up the chat yourself.
