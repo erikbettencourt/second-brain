@@ -53,7 +53,7 @@ Setup ends with a test that goes from your phone to your list and back. It isn't
 
 ## Update it
 
-An update replaces only the shared rules. It never changes your rules, your list or your work, though it may add a new setup answer to My rules.
+An update replaces only the shared rules. It never changes your rules, your list or your work, though it may add a new setup answer to My rules. Once in a while a release changes how something is stored, and the changelog says so.
 
 1. Open the [latest release](https://github.com/erikbettencourt/second-brain/releases/latest), download **Source code (zip)** and unzip it into your Second Brain folder, in place of the old setup files. With Sheets or Notion, you can attach the zip to a chat.
 2. Say "Read skills/setup/SKILL.md in the new setup files and update my Second Brain."
@@ -70,7 +70,7 @@ We're being careful not to promise more than we've tried.
 - **Changed after testing:** a review found gaps in the inbox and change rules. Those rules were rewritten and tested again the same way. The weekly pass and setup questions haven't been run.
 - **Added after testing:** the wording for short to-dos and grouping, two reviewer checks, the safety rule lines, the changes to the two 1.0 skills, the rule about vetting recommendations, the to-do for a chat that never wrapped up, the Related projects and References fields, the reviewer's fact check, the rule about finished reports, reviews that stay on the list after three days, and the Before you start step and step by step order in setup. They were read through, not run.
 - **Tested on made-up files, with a fresh Claude session:** checking questions against past decisions. Two that were already settled came off, including one settled months earlier in a decision with no project on it. One was cut down to the part still open, one was kept with both earlier answers quoted, and two real ones stayed, including one marked Not checked yet. That was the project manager's pass. The check before a check-in was run once, by another session. It found a gap with same-day decisions, and that's fixed.
-- **Not tested yet:** setup from start to finish, the inbox on a real free Notion workspace, My rules and updates in Notion or Google Sheets, scheduled runs on this version, a Google Sheets inbox, anything on ChatGPT, and any to-do app.
+- **Not tested yet:** setup from start to finish, the briefing table in files or Google Sheets and moving an old briefing into it with an update, the inbox on a real free Notion workspace, My rules and updates in Notion or Google Sheets, scheduled runs on this version, a Google Sheets inbox, anything on ChatGPT, and any to-do app.
 
 [Test it yourself](docs/try-it.md) has short steps for each. [Plans and limits](docs/plans-and-limits.md) shows what we checked and where it came from.
 
