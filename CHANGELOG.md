@@ -6,15 +6,15 @@ Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and thr
 
 **The briefing**
 
-- **It's a table now, and it can't pile up.** Each run gets one row, and so does each thing the next run must know. What's settled drops out of view by itself, and a run reads only the live notes and the last few runs. Before, a busy setup could end up with a very long page and a stack of dated copies.
-- **If you're updating,** the briefing changes shape, so your assistant saves a copy, makes the new table and moves your current briefing into it. If you made archive copies, they go in as rows too. It counts everything against the copy, and removes old pages only with your yes.
+- **It's a table now, and it can't pile up.** Each run that finished something or got newly stuck gets one row, and so does each thing the next run must know. What's settled drops out of view by itself, and a run reads only the live notes and the last few runs. Before, a busy setup could end up with a very long page and a stack of dated copies.
+- **If you're updating,** the briefing changes shape, so your assistant saves a copy, makes the new table and moves your current briefing into it. If you made archive copies, they go in as rows too. Last run and Weekly pass done become notes, Finished becomes a run row, and anything still stuck becomes a note. It checks everything against the copy, and removes old pages only with your yes.
 - **If you're on 1.0,** your rulebook still decides how the briefing works. Where a skill in `.claude/skills/` says the briefing's check-in topics, those can be rows in the same table. Keep the count line, and the dates of the weekly and monthly work, on one note each that you reuse.
 
 **Finished work**
 
-- **Review status lives on the list only.** If your finished work has its own review status, such as Needs review on an Artifacts table in a 1.0 setup, you can remove it. It's a second copy, and it goes out of date. Keep any other status you use, such as Final or Archived.
+- **Review status lives on the list only.** If your finished work has its own review status, such as Needs review on an Artifacts table in a 1.0 setup, you can remove it. First check that everything marked Needs review there is also on your list. It's a second copy, and it goes out of date. Keep any other status you use, such as Final or Archived.
 
-**Not tested in every home yet.** One Notion setup has just made the move, before any scheduled run had used it. Files and Google Sheets haven't been tried.
+**Not tested in every home yet.** One 1.0 setup in Notion has made the move, and one full worker run with its project manager pass has used it since. Files and Google Sheets haven't been tried.
 
 ## v2.2.0, Second Brain v2.2
 

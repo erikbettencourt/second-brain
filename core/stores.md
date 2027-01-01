@@ -9,7 +9,7 @@ The list is the heart of it. Everything else is a light store beside it. Fields 
 | Decisions | Decision, Date, Project, Item | Item is the ID it changed, or "none" |
 | Notes | Name, Date, Status, Project, then the notes | One entry per conversation. Status is Open or Wrapped up. |
 | Finished work | Name, Type, Project, Item, Link | The work itself. Review status lives on the list only, so never add one here. |
-| Briefing | Name, Type, Status, Date, Details, Waits for, Look again | One row per run and one per note, from [templates/briefing.md](../templates/briefing.md). Type is Run or Note. Status is Open, Held or Settled. A run reads only the Open and Held notes and the last few runs, so old rows never slow it down. |
+| Briefing | Name, Type, Status, Date, Details, Waits for, Look again | One row per run that did something and one per note, from [templates/briefing.md](../templates/briefing.md). Type is Run or Note. Status is Open, Held or Settled. A run reads only the Open and Held notes and the last few runs, so old rows never slow it down. |
 | Inbox | See [templates/inbox.md](../templates/inbox.md) | A Notion table, an Inbox tab in Google Sheets, `inbox.md`, or a view when the list is in Notion |
 | My rules | From [templates/my-rules.md](../templates/my-rules.md) | The person's own rules and setup answers. Kept apart from Rules, so an update can't touch it. |
 | Rules | The other files in `templates/` and everything in `skills/`, except setup | Shared by everyone, and replaced by an update |
