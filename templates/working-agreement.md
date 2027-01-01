@@ -51,6 +51,7 @@ The one-page shared rulebook. Setup or an update fills in {{NAME}}, {{MY_RULES}}
 | Adding or changing an item | List |
 | Reading or filling the inbox | Inbox |
 | A scheduled run, or "work the list" | Worker |
+| Reading or changing the briefing | Briefing |
 | The start of every run | Project manager |
 | Checking finished work | Reviewer |
 | Writing something {{NAME}} will publish or send | Copy pass |

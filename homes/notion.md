@@ -18,7 +18,7 @@ Say "move my Second Brain into Notion". The assistant follows these steps.
 
 1. **Stop the schedule,** collect any inbox answers, and copy the folder or sheet somewhere safe.
 2. **Build the stores** with the same field names and choices.
-3. **Copy projects first,** so items can link to them. Then the list, decisions, notes and finished work. IDs stay the same. If Open holds a file path, put the file's contents on a Finished work page and link Open to that, because the Notion field only takes web links.
+3. **Copy projects first,** so items can link to them. Then the list, decisions, notes, finished work, and the briefing's Open and Held notes. IDs stay the same. If Open holds a file path, put the file's contents on a Finished work page and link Open to that, because the Notion field only takes web links.
 4. **Bring open items and the last month.** Older closed items can stay in the copy. Every line you move uses space.
 5. **Check it.** Count the items in each status on both sides. Then compare five of them field by field, including one with a CHANGE.
 6. **Copy My rules and the shared rules.** Then point them to Notion: Where things are and the home line in My rules, the My rules location in the Working Agreement, and both pasted prompts.

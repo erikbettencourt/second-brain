@@ -68,16 +68,16 @@ Finish with one short message: that it's ready, anything that failed, that they 
 
 ## Updating
 
-An update replaces the shared rules and nothing else. My rules, the list and everything they've made stay as they are, apart from any new setup answer.
+An update replaces the shared rules and nothing else, unless the changelog says a store changes shape. My rules, the list and everything they've made stay as they are, apart from any new setup answer and the link to a store that moved.
 
 1. **Check the version.** Compare "Shared rules from" in their Working Agreement with the first `##` heading in the new `CHANGELOG.md`. If it's the same release, say so and stop. No such line means 2.0. Unreleased files can always be compared.
 2. **Make My rules if there isn't one.** Setups from 2.0 don't have it. Fill it in from their old pages: their answers, any rules they added, Where things are, Project rules, and the voice notes and lines in the copy pass. Read it back and get a yes.
 3. **Compare before you write.** Read each shared page they have beside the new one, rule by rule.
 4. **Show what would go first.** Quote every rule that's on their pages and not in the new ones, even small ones. Skip filled-in answers, because step 7 puts them back. Compare an installed module's rules with its new `module.md`. If one only moved, say where. If the changelog doesn't mention it, say they may have added it themselves. Then sum up what's changed and new, and name any new or changed rule that disagrees with one of theirs. Theirs still wins, safety rules included, with no extra check.
 5. **Ask which they want to keep,** then whether to go ahead. Change nothing without a yes.
-6. **Stop the schedule and save a dated copy** of My rules and the shared rules, outside the places a run reads.
-7. **Add the rules they're keeping** to My rules, like any rule they state. Then replace the shared rules with the new ones, filled in from My rules. Put each installed module's rules back at its markers. Remove shared pages the release no longer has. Leave the briefing alone. In a folder, make `AGENTS.md` match `core/stores.md`. If the changelog adds a field to a store, add it empty. If it adds a setup answer, add it to My rules. Ask for it, or use the default under Connect, then build.
-8. **Check it.** My rules has to match its copy word for word, apart from rules they just chose to keep and any new setup answer. No double braces are left.
+6. **Stop the schedule and save a dated copy** of My rules, the shared rules, and any store that's changing shape with its old copies, outside the places a run reads.
+7. **Add the rules they're keeping** to My rules, like any rule they state. Then replace the shared rules with the new ones, filled in from My rules. Put each installed module's rules back at its markers. Remove shared pages the release no longer has. Leave every store alone unless the changelog says it changes shape and theirs hasn't already. Then make the new one from `core/stores.md`, move the contents in, and count them against the saved copy. Update its line under Where things are, and remove the old pages only with their yes. In a folder, make `AGENTS.md` match `core/stores.md`. If the changelog adds a field to a store, add it empty. If it adds a setup answer, add it to My rules. Ask for it, or use the default under Connect, then build.
+8. **Check it.** My rules has to match its copy word for word, apart from rules they just chose to keep, any new setup answer and the line for a store that moved. No double braces are left.
 9. **Hand over.** If the two pasted blocks changed, give them the new ones, one at a time. Turn the schedule back on, and say in a sentence that it's done.
 
 ## Adding a module

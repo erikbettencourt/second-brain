@@ -5,7 +5,7 @@ description: One run of approved work in a Second Brain. Use for the hourly sche
 
 # Worker
 
-The owner isn't here. Don't ask them anything or wait for a reply. Read their Working Agreement, My rules, list rules and inbox rules first.
+The owner isn't here. Don't ask them anything or wait for a reply. Read their Working Agreement, My rules, list rules, inbox rules and briefing rules first. Then read the briefing's Open and Held notes and its last few runs, and nothing older.
 
 1. **Collect inbox answers** if they have an inbox.
 2. **Do the project manager's pass** (its own skill). It goes first so it still happens if you run out of room.
@@ -19,7 +19,7 @@ The owner isn't here. Don't ask them anything or wait for a reply. Read their Wo
    6. Save the work where finished work goes, and put its link or path in Open as soon as there's a draft.
 5. **Review it** with the reviewer skill, using a fresh helper if you can start one. Fix what it finds, three rounds at most.
 6. **Hand over.** Check once more that the item is still yours and has no new changes. Set it to Needs review with Handed over, then read it back in case a change landed as you wrote. Bookkeeping with nothing to look at goes straight to Done.
-7. **Finish.** Update the projects you touched, fill the inbox, and rewrite the briefing in a few lines: when this ran, what finished, what's stuck and why.
+7. **Finish.** Update the projects you touched, fill the inbox, and update the briefing as the briefing rules say. Write the time on the Last checked note. Settle notes that are no longer true, and add or change one for anything the next run must know. If this run finished something or found something newly stuck, add one row for it.
 
 If something is blocked, retry and try another route. Then write what you tried and the exact error on the item. If only the owner can unblock it, set Waiting on to them, with short instructions.
 
